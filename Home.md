@@ -1,0 +1,1 @@
+Welcome to the FYP wiki! This project was originally created as my Final Year Project and the documentation as such is still in development. When I have a substantial amount I'll move to readme.io. ou can find further details on usage, development and bug reporting in this wiki
