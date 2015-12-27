@@ -4,7 +4,11 @@
  
  1. Edit your python3 installer using `brew edit python3` so that it downloads and installs python34 instead, and save this as python34.rb. Then run `brew install python34.rb`
 
- 1. Install pyqt - `brew install pyqt --with-python3`. Then go to [Lilypond](http://lilypond.org) and install Lilypond which is used for producing PDFs from sheet music.
+ 1. Install pyqt - `brew install pyqt --with-python3`. 
+
+ 1. Install poppler and the pyqt bindings - `brew install poppler --with-qt`.
+
+ 1. 
 
  1. Clone this repo, go to the directory that you cloned it to and run `pip3 freeze > requirements.txt` if requirements.txt does not exist. Then run `pip3 install -r requirements.txt`. There's a fancier pipe way of doing this but I don't really know the syntax?
 
