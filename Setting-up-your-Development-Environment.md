@@ -1,3 +1,6 @@
+# All Platforms
+Contact the lovely developers at [MuseScore](http://musescore.com) and request an API key. Set an environment variable called MSCORE and put the key as the value.
+
 # On Mac
 To install all the requirements I recommend MacPorts. You may use home-brew, but I recommend macports because they have a recipe which encapsulates the 2 hardest package dependencies: pyqt4 and poppler. Future devs may want to write instructions for home-brew.
 
