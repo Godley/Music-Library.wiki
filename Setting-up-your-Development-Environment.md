@@ -21,5 +21,10 @@ Before going down either route, you will need to install Xcode from the App stor
 Linux is basically all apt-get based. Fetch python3-qt4, python-qt4-dev, python3-sip, python3-sip-dev, libpoppler-qt4-4, libpoppler-qt4-dev from apt-get as well as pip if you don't already have it, then pip3 install python-poppler-qt4. Requests will probably already be in your site packages. Also run pip3 install MuseParse which is our musicXML renderer.
 
 # On Windows
-Install python3, then pip. Go to the riverbank computing website and download the pyqt4 installer and run it. Poppler instructions still to come, but you should be able to run the program without issues, you just can't view any files just get.
-Download and install lilypond. If you wish, you may also set up your path spec as detailed in their lilypond command line instructions. Also run pip3 install MuseParse which is our musicXML renderer.
+ 1. Install [Python 3.4.3](https://www.python.org/downloads/release/python-343/).
+ 
+ 1. [From Riverbank Computing](https://www.riverbankcomputing.com/software/pyqt/download), navigate to **Binary Packages** and download the pyqt4 installer and run it. 
+
+ 1. [Download](http://lilypond.org/windows.html) and install Lilypond.
+
+ 1. Clone this repo, navigate to the home folder and run `pip3 install -r requirements.txt`
